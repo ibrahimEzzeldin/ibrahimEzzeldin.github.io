@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Ibrahim Ezzeldin Mirghani, Service Desk Analyst (L2 escalation, change owner, automation) in Abu Dhabi.">
+<meta property="og:title" content="Ibrahim Ezzeldin Mirghani">
+<meta property="og:description" content="The last line before the vendor. L2 escalation, change owner and automation on a K-12 platform with 100,000+ users.">
+<meta property="og:type" content="website">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}</style>
+<title>Ibrahim Mirghani Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one long white gallery wall; each section is a headline in heavy condensed grotesk + an italic serif tail, content below. */
+:root{
+  --paper:#f7f7f5; --ink:#111214; --mute:#6b6e74; --line:#dcdcd8; --tile:#ffffff; --tile-ink:#111214; --invert:#111214; --invert-ink:#f7f7f5; --ghost:#e4e4e0;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0e0f11; --ink:#f2f2ef; --mute:#9a9da3; --line:#2a2c30; --tile:#17181b; --tile-ink:#f2f2ef; --invert:#f2f2ef; --invert-ink:#0e0f11; --ghost:#1d1f22; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0e0f11; --ink:#f2f2ef; --mute:#9a9da3; --line:#2a2c30; --tile:#17181b; --tile-ink:#f2f2ef; --invert:#f2f2ef; --invert-ink:#0e0f11; --ghost:#1d1f22; color-scheme:dark}
+
+body{background:var(--paper);color:var(--ink);font-family:var(--display);font-stretch:100%;font-size:16px;line-height:1.5;padding-inline:clamp(16px,5vw,72px)}
+.wrap{max-width:1180px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+nav .who{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+nav ul{display:flex;gap:6px;list-style:none;padding:0;margin:0;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--invert);color:var(--invert-ink);outline:none}
+section{padding-block:clamp(56px,9vw,120px);border-bottom:1px solid var(--line)}
+h1,h2{font-weight:850;font-stretch:72%;letter-spacing:-.02em;line-height:.92;margin:0;text-wrap:balance}
+h2{font-size:clamp(44px,7vw,96px)}
+h2 em,h1 em{font-family:var(--serif);font-weight:400;font-stretch:100%;font-style:italic;letter-spacing:0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+.lede{max-width:58ch;color:var(--mute);font-size:17px;margin-top:22px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:clamp(40px,7vw,90px) 0;border-bottom:1px solid var(--line)}
+.ghostname{font-weight:900;font-stretch:62%;font-size:clamp(120px,27vw,360px);line-height:.8;color:var(--ghost);letter-spacing:-.03em;white-space:nowrap;user-select:none;margin-left:-.04em}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:end;margin-top:clamp(-150px,-11vw,-40px);position:relative}
+.hero h1{font-size:clamp(52px,8.6vw,118px)}
+.hero .sub{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--mute);margin-top:18px;text-transform:uppercase}
+.portrait{justify-self:end;width:min(100%,340px);aspect-ratio:3/4;background:var(--invert);color:var(--invert-ink);border-radius:18px 18px 0 0;display:flex;flex-direction:column;justify-content:space-between;padding:22px}
+.portrait .mono{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.portrait .ini{font-weight:900;font-stretch:62%;font-size:150px;line-height:.8;letter-spacing:-.04em}
+.portrait .ini em{font-family:var(--serif);font-weight:400;font-stretch:100%;font-size:64px;letter-spacing:0}
+.hero-foot{display:flex;gap:28px;flex-wrap:wrap;padding-block:22px;font-size:14px}
+.hero-foot b{font-weight:800}
+
+/* hi + id card */
+.hi{display:grid;grid-template-columns:1fr 360px;gap:clamp(32px,6vw,80px);align-items:start}
+.hi p{max-width:56ch;font-size:18px;margin:20px 0 0}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,32px);line-height:1.2;margin-top:30px;max-width:24ch}
+.lanyard{display:flex;flex-direction:column;align-items:center}
+.strap{width:26px;height:70px;background:repeating-linear-gradient(180deg,var(--invert) 0 8px,var(--mute) 8px 10px)}
+.clip{width:46px;height:18px;border:3px solid var(--mute);border-radius:6px;margin-top:-2px}
+.card{width:300px;height:430px;perspective:1200px;cursor:pointer;margin-top:-4px;border:0;padding:0;background:none;font:inherit;color:inherit}
+.card-in{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;animation:sway 6s ease-in-out infinite}
+.card.flip .card-in{transform:rotateY(180deg);animation:none}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.face{position:absolute;inset:0;backface-visibility:hidden;background:var(--tile);border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.12);padding:22px;display:flex;flex-direction:column;text-align:left}
+.face.back{transform:rotateY(180deg)}
+.face .top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.face .photo{margin:22px 0 16px;width:110px;height:130px;border-radius:10px;background:var(--invert);color:var(--invert-ink);display:grid;place-items:center;font-weight:900;font-stretch:62%;font-size:58px}
+.face .nm{font-weight:850;font-stretch:75%;font-size:30px;line-height:.95}
+.face .rl{font-size:13px;color:var(--mute);margin-top:6px}
+.face dl{margin:auto 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:12px}
+.face dt{font-family:var(--mono);color:var(--mute);text-transform:uppercase;font-size:10px;letter-spacing:.08em;padding-top:2px}
+.face dd{margin:0}
+.barcode{height:34px;margin-top:14px;background:repeating-linear-gradient(90deg,var(--tile-ink) 0 2px,transparent 2px 4px,var(--tile-ink) 4px 5px,transparent 5px 9px,var(--tile-ink) 9px 12px,transparent 12px 14px)}
+.back h3{font-weight:850;font-stretch:75%;font-size:22px;margin:18px 0 10px}
+.back ul{margin:0;padding-left:18px;font-size:13px;display:grid;gap:6px}
+.hint{font-family:var(--mono);font-size:11px;color:var(--mute);margin-top:14px}
+
+/* periodic table */
+.pt-head{display:grid;grid-template-columns:1fr 300px;gap:32px;align-items:end}
+.legend{display:flex;flex-wrap:wrap;gap:8px}
+.legend button{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);background:var(--tile);color:var(--ink);padding:6px 10px;border-radius:99px;cursor:pointer}
+.legend button[aria-pressed="true"]{background:var(--invert);color:var(--invert-ink);border-color:var(--invert)}
+.pt-body{display:grid;grid-template-columns:1fr 280px;gap:24px;margin-top:40px}
+.table{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.el{aspect-ratio:1;background:var(--tile);border:1px solid var(--line);border-radius:10px;padding:8px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:transform .2s,background .2s,opacity .2s;font:inherit;color:var(--ink);text-align:left;min-width:0}
+.el:hover,.el:focus-visible,.el.on{background:var(--invert);color:var(--invert-ink);transform:translateY(-3px);outline:none}
+.el.dim{opacity:.22}
+.el .n{font-family:var(--mono);font-size:10px;opacity:.6}
+.el .s{font-weight:850;font-stretch:80%;font-size:clamp(18px,2.6vw,30px);line-height:1}
+.el .w{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.detail{background:var(--invert);color:var(--invert-ink);border-radius:14px;padding:24px;align-self:start;position:sticky;top:20px}
+.detail .s{font-weight:900;font-stretch:70%;font-size:96px;line-height:.85}
+.detail .nm{font-weight:800;font-size:20px;margin-top:10px}
+.detail .cat{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.65;margin-top:4px}
+.detail p{font-size:14px;margin:14px 0 0;opacity:.9}
+
+/* built: sideways scroll */
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;margin-top:40px}
+.rail::-webkit-scrollbar{height:6px}.rail::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px}
+.proj{flex:0 0 min(340px,82vw);scroll-snap-align:start;background:var(--tile);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;min-height:300px}
+.proj .tag{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.proj h3{font-weight:850;font-stretch:75%;font-size:30px;line-height:.95;margin:0}
+.proj p{font-size:14px;color:var(--mute);margin:0}
+.proj .stack{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
+.proj .stack span{font-family:var(--mono);font-size:11px;border:1px solid var(--line);border-radius:99px;padding:3px 9px}
+.proj.dark{background:var(--invert);color:var(--invert-ink);border-color:var(--invert)}
+.proj.dark p,.proj.dark .tag{color:var(--invert-ink);opacity:.7}
+.proj.dark .stack span{border-color:currentColor}
+
+/* timeline */
+.tl{margin-top:44px;display:grid}
+.row{display:grid;grid-template-columns:170px 1fr;gap:24px;padding-block:20px;border-top:1px solid var(--line)}
+.row .when{font-family:var(--mono);font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:4px}
+.row h3{font-weight:800;font-stretch:85%;font-size:22px;margin:0;line-height:1.1}
+.row .org{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--mute)}
+.row p{margin:6px 0 0;font-size:14px;max-width:70ch}
+.row .kind{display:inline-block;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);border-radius:99px;padding:2px 8px;margin-bottom:8px}
+
+/* results */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:44px}
+.stat{background:var(--tile);padding:26px 22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.stat .v{font-weight:900;font-stretch:68%;font-size:clamp(44px,5.6vw,72px);line-height:.9;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat .v small{font-family:var(--serif);font-weight:400;font-stretch:100%;font-style:italic;font-size:.45em;letter-spacing:0}
+.stat .l{font-size:13px;color:var(--mute)}
+
+/* contact */
+.contact h2{font-size:clamp(52px,9vw,124px)}
+.lines{display:grid;gap:4px;margin-top:40px}
+.line{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.line .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);min-width:90px}
+.line .val{font-weight:700;font-stretch:85%;font-size:clamp(20px,3vw,34px);flex:1;min-width:0;overflow-wrap:anywhere}
+.line a.val{color:var(--ink);text-decoration:none}
+.copy{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ink);background:none;color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer}
+.copy:hover,.copy:focus-visible{background:var(--invert);color:var(--invert-ink);outline:none}
+footer{padding-block:28px;font-family:var(--mono);font-size:11px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* reveal: visible at rest, slides in when JS runs */
+.rv{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.js .rv.pre{transform:translateY(30px);opacity:.001}
+
+@media (max-width:900px){
+  .hero-grid,.hi,.pt-head,.pt-body{grid-template-columns:1fr}
+  .portrait{justify-self:start;width:min(100%,260px)}
+  .portrait .ini{font-size:110px}
+  .lanyard{align-items:flex-start;padding-left:20px}
+  .detail{position:static}
+  .table{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .row{grid-template-columns:1fr;gap:6px}
+}
+@media (max-width:440px){.table{grid-template-columns:repeat(4,minmax(0,1fr))}.card{width:270px;height:410px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+</head><body>
+<div class="wrap">
+<nav>
+  <span class="who">Ibrahim E. Mirghani · Abu Dhabi</span>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#stack">Stack</a></li>
+    <li><a href="#built">Built</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#results">Results</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="ghostname" aria-hidden="true">IBRAHIM</div>
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Service Desk Analyst · L2 escalation · change owner · automation</div>
+      <h1>The last line <em>before the vendor.</em></h1>
+      <div class="sub">K-12 platform · 100,000+ users · since Dec 2020</div>
+    </div>
+    <div class="portrait" id="hero-portrait">
+      <span class="mono">Intro · IEM</span>
+      <span class="ini">IE<em>m</em></span>
+      <span class="mono">Abu Dhabi, UAE</span>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span><b>ITIL v4</b> Foundation</span>
+    <span><b>AZ-900</b> Azure Fundamentals</span>
+    <span><b>ChromeOS</b> Administrator</span>
+    <span><b>Scrum</b> Foundation</span>
+  </div>
+</header>
+
+<section id="about" class="hi">
+  <div class="rv">
+    <div class="eyebrow">About</div>
+    <h2>Hi, I'm <em>Ibrahim.</em></h2>
+    <p>I'm the L2 escalation point on the Alef Education platform, delivered through e&amp; enterprise. I own P1 and P2 incidents end to end, run changes under CAB, administer ServiceDesk Plus, and automate the work nobody should do by hand.</p>
+    <p>When a vendor bug hides behind a "Loading" spinner, I open DevTools, find the cause, and send them the proof.</p>
+    <div class="quote">"On paper my title says service desk. In practice, I'm the last line before the vendor."</div>
+  </div>
+  <div class="lanyard rv">
+    <div class="strap"></div><div class="clip"></div>
+    <button class="card" id="idcard" aria-label="ID card, press to flip">
+      <div class="card-in">
+        <div class="face">
+          <div class="top"><span>Staff · L2</span><span>No. 2020-12</span></div>
+          <div class="photo">IM</div>
+          <div class="nm">Ibrahim Ezzeldin Mirghani</div>
+          <div class="rl">Service Desk Analyst (L2: Escalation Point, Change Owner &amp; Automation)</div>
+          <dl>
+            <dt>Base</dt><dd>Abu Dhabi, UAE</dd>
+            <dt>Speaks</dt><dd>Arabic, English, Urdu</dd>
+            <dt>Since</dt><dd>Dec 2020 · Alef Education</dd>
+          </dl>
+          <div class="barcode" aria-hidden="true"></div>
+        </div>
+        <div class="face back">
+          <div class="top"><span>Rules I work by</span><span>Rev. 3.0</span></div>
+          <h3>Whose permissions does it run with?</h3>
+          <ul>
+            <li>AI agents are read-only by default.</li>
+            <li>Least privilege, always.</li>
+            <li>A person approves anything that touches production.</li>
+            <li>Stakeholder update every 20 minutes during a major incident.</li>
+            <li>Prove the bug, then hand it over.</li>
+          </ul>
+          <div class="barcode" style="margin-top:auto" aria-hidden="true"></div>
+        </div>
+      </div>
+    </button>
+    <div class="hint">Tap the card to flip it</div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="pt-head rv">
+    <div>
+      <div class="eyebrow">Stack</div>
+      <h2>The periodic table <em>of my stack.</em></h2>
+    </div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <div class="pt-body">
+    <div class="table" id="table"></div>
+    <aside class="detail" id="detail" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section id="built">
+  <div class="rv">
+    <div class="eyebrow">Built</div>
+    <h2>Things I've <em>built.</em></h2>
+    <p class="lede">Newest first. Scroll sideways.</p>
+  </div>
+  <div class="rail" tabindex="0" aria-label="Projects">
+    <article class="proj dark">
+      <span class="tag">New · Nov 2026 · ServiceDesk Plus</span>
+      <h3>Bulk Update automation</h3>
+      <p>Bulk requests arrive as CSV sheets of tasks and tickets to close. The automation reads them inside SDP, a dry-run note shows every change first, and one "Run Bulk Update" click closes the tasks, then the tickets. Every write is re-read to confirm it. Tested in the sandbox up to 75 rows (40 tasks, 35 tickets) in one request. Go-live waits on change approval.</p>
+      <div class="stack"><span>Deluge</span><span>SDP REST API</span><span>Custom menu</span><span>Triggers</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">New · Oct 2026 · Chrome</span>
+      <h3>Aqua extensions</h3>
+      <p>Two Chrome extensions for the team: Aqua New Tab (v1.5) with a user search technicians can run from a new tab, and Aqua Meeting Assistant.</p>
+      <div class="stack"><span>JavaScript</span><span>Chrome extensions</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">New · Oct 2026 · Incidents</span>
+      <h3>P1/P2 alerting design</h3>
+      <p>Documented three integration paths for ServiceDesk Plus and Endpoint Central: a cloud relay, P1/P2 incidents into Datadog On-Call, and a Slack incident channel.</p>
+      <div class="stack"><span>Datadog On-Call</span><span>Slack</span><span>Endpoint Central</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">New · Oct 2026 · Asset data</span>
+      <h3>271 assets put right</h3>
+      <p>A school's 271 laptops showed the wrong product. I restored every record to the right model and In Use state, and confirmed none were left on the old product.</p>
+      <div class="stack"><span>SDP assets</span><span>CSV import</span></div>
+    </article>
+    <article class="proj dark">
+      <span class="tag">Dashboard</span>
+      <h3>USD-Ops</h3>
+      <p>My Python dashboard over the ServiceDesk Plus REST API. It tracks 12,561 tickets.</p>
+      <div class="stack"><span>Python</span><span>FastAPI</span><span>SDP REST API</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">Automation</span>
+      <h3>82% less manual work</h3>
+      <p>Scripts that took repeat tasks off the team's hands.</p>
+      <div class="stack"><span>PowerShell</span><span>Bash</span><span>Python</span><span>Deluge</span><span>JavaScript</span><span>Apps Script</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">AI · with the vendor</span>
+      <h3>AI service agent</h3>
+      <p>83.65% of conversations resolved without an agent. 532 questions, 94.17% answered, 3.14% needed a person.</p>
+      <div class="stack"><span>Conversational AI</span><span>Knowledge base</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">GitHub</span>
+      <h3>api-sync-toolkit</h3>
+      <p>A rate-limit-aware REST client with delta sync, retry on 429 and idempotency.</p>
+      <div class="stack"><span>REST</span><span>Delta sync</span><span>Retries</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">GitHub</span>
+      <h3>policy-engine-demo</h3>
+      <p>A small policy engine demo published on my GitHub portfolio.</p>
+      <div class="stack"><span>Access policy</span></div>
+    </article>
+    <article class="proj">
+      <span class="tag">Documentation</span>
+      <h3>SOPs, v3.0</h3>
+      <p>Three SOPs used to train new agents. The onboarding and offboarding SOP rewritten to v3.0 after a full template audit.</p>
+      <div class="stack"><span>Training</span><span>Template audit</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="work">
+  <div class="rv">
+    <div class="eyebrow">Work</div>
+    <h2>Education and work, <em>in order.</em></h2>
+  </div>
+  <div class="tl">
+    <div class="row rv"><div class="when">Dec 2020 – now</div><div><span class="kind">Work</span><h3>Service Desk Analyst (L2: Escalation Point, Change Owner &amp; Automation)</h3><div class="org">Alef Education Project, through e&amp; enterprise</div><p>Escalation point for about 10 L1 and 10 L2 agents plus the onsite teams. Owner of 7+ applications in the ITSM and of admin authentication on the Alef cloud applications.</p></div></div>
+    <div class="row rv"><div class="when">Apr 2018 – Nov 2020</div><div><span class="kind">Work</span><h3>IT Analyst</h3><div class="org">AL Fahad Electrical Services LLC</div><p>SAP-integrated systems, incident response, network configuration, patch tracking and audits.</p></div></div>
+    <div class="row rv"><div class="when">Jan 2017 – Feb 2018</div><div><span class="kind">Work</span><h3>Quality Control Officer</h3><div class="org">ADFSC (AYADI outsource)</div><p>ISO 9001:2015 and Oracle JD documentation.</p></div></div>
+    <div class="row rv"><div class="when">Apr 2015 – Jan 2017</div><div><span class="kind">Work</span><h3>Project Administration, Document Control, Service Advisor</h3><div class="org">Western Bainoona Group</div><p>SAP updates and records.</p></div></div>
+    <div class="row rv"><div class="when">Dec 2012 – Mar 2015</div><div><span class="kind">Work</span><h3>Admin and Security Officer Team Leader &amp; Customer Care</h3><div class="org">Spark Security Services</div></div></div>
+    <div class="row rv"><div class="when">Dec 2010 – Nov 2012</div><div><span class="kind">Work</span><h3>Technical Support Assistant Engineer</h3><div class="org">Civil Registrations Dept, Ministry of Interior, Sudan</div></div></div>
+    <div class="row rv"><div class="when">2011</div><div><span class="kind">Education</span><h3>Diploma in Computer Science</h3><div class="org">Almoalem Institute, Khartoum · GPA 3.5</div></div></div>
+    <div class="row rv"><div class="when">2010</div><div><span class="kind">Education</span><h3>BSc Physics</h3><div class="org">Sudan University of Science and Technology · GPA 3.7</div></div></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="rv">
+    <div class="eyebrow">Results</div>
+    <h2>Results, <em>measured.</em></h2>
+  </div>
+  <div class="stats">
+    <div class="stat"><span class="v">82<small>%</small></span><span class="l">less manual workload through automation</span></div>
+    <div class="stat"><span class="v">83.65<small>%</small></span><span class="l">of AI agent conversations resolved without a person</span></div>
+    <div class="stat"><span class="v">260</span><span class="l">tickets closed at zero backlog in one cycle</span></div>
+    <div class="stat"><span class="v">100k<small>+</small></span><span class="l">users on the platform I support</span></div>
+    <div class="stat"><span class="v">20<small>min</small></span><span class="l">between stakeholder updates in a major incident</span></div>
+    <div class="stat"><span class="v">5<small>of 6</small></span><span class="l">CAB change records owned end to end in one cycle</span></div>
+    <div class="stat"><span class="v">211,754</span><span class="l">asset records checked to find a 14.8% data gap</span></div>
+    <div class="stat"><span class="v">7<small>+</small></span><span class="l">applications I own in the ITSM</span></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="rv">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's fix something <em>together.</em></h2>
+  </div>
+  <div class="lines">
+    <div class="line"><span class="k">Email</span><span class="val" id="em">ibrahimezzeldinmirghani@gmail.com</span><button class="copy" data-copy="em">Copy</button></div>
+    <div class="line"><span class="k">GitHub</span><a class="val" href="https://github.com/ibrahimEzzeldin" target="_blank" rel="noopener">github.com/ibrahimEzzeldin</a><span></span></div>
+  </div>
+</section>
+
+<footer><span>© 2026 Ibrahim Ezzeldin Mirghani</span><span>Abu Dhabi, UAE</span></footer>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+const EL=[
+ ["Sd","ServiceDesk Plus","itsm","My main ITSM. I administer it and own 7+ applications in it."],
+ ["Sn","ServiceNow","itsm","Ticket handling."],
+ ["Ji","Jira","itsm","Where developers and product owners pick up my escalations."],
+ ["It","ITIL v4","itsm","Foundation certified, 6 Mar 2021. Incident, change and release in practice."],
+ ["Cb","CAB changes","itsm","6 change records in one cycle, 5 owned end to end."],
+ ["Sc","Scrum","itsm","Scrum Foundation certified."],
+ ["Dd","Datadog","obs","First link in my alerting chain: Datadog, Opsgenie, Slack."],
+ ["Og","Opsgenie","obs","Routes Datadog alerts to the on-call."],
+ ["Sl","Slack","obs","Where alerts land and incident updates go out."],
+ ["Sp","Splunk","obs","Log search during incidents."],
+ ["Dy","Dynatrace","obs","Application monitoring."],
+ ["Om","OpManager","obs","Infrastructure monitoring."],
+ ["Py","Python","code","USD-Ops dashboard and automations."],
+ ["Fa","FastAPI","code","The framework behind USD-Ops."],
+ ["Ps","PowerShell","code","Automation scripts."],
+ ["Ba","Bash","code","Automation scripts."],
+ ["Js","JavaScript","code","Automation scripts."],
+ ["Dl","Deluge","code","Zoho scripting for ITSM automation."],
+ ["Gs","Apps Script","code","Google Apps Script automations."],
+ ["Sq","SQL","code","SELECT queries and JOINs against a real database."],
+ ["Ra","REST APIs","code","SDP REST API, rate limits, retry on 429, idempotency."],
+ ["Dt","DevTools","debug","How I traced a vendor P2 to a missing status field, fixed the same day."],
+ ["Ha","HAR logs","debug","Captured and sent to the vendor as evidence."],
+ ["Lx","Linux logs","debug","I read and analyse application logs on Linux."],
+ ["Az","Azure","cloud","AZ-900 Azure Fundamentals, Jun 2025."],
+ ["Co","ChromeOS","cloud","Google ChromeOS Administrator, 22 Dec 2024."],
+ ["Sa","SAP","cloud","SAP-integrated systems and updates in earlier roles."],
+ ["Ai","AI agents","ai","Used daily in VS Code. Read-only by default."],
+ ["Mc","MCP","ai","How I connect AI agents to tools, with least privilege."],
+ ["Ce","Chrome ext.","code","Aqua New Tab and Aqua Meeting Assistant, built for the team."],
+ ["Gh","GitHub","ai","api-sync-toolkit and policy-engine-demo."],
+ ["Lp","Least privilege","ai","A person approves anything that touches production."]
+];
+const CATS={itsm:"Service management",obs:"Monitoring & alerting",code:"Automation & code",debug:"Debugging",cloud:"Platforms & certs",ai:"AI & tooling"};
+const table=document.getElementById('table'),detail=document.getElementById('detail'),legend=document.getElementById('legend');
+let current=0,filter=null;
+function show(i){
+  current=i;const [s,n,c,d]=EL[i];
+  detail.innerHTML=`<div class="s">${s}</div><div class="nm">${n}</div><div class="cat">${String(i+1).padStart(2,'0')} · ${CATS[c]}</div><p>${d}</p>`;
+  table.querySelectorAll('.el').forEach((b,j)=>b.classList.toggle('on',j===i));
+}
+EL.forEach(([s,n,c],i)=>{
+  const b=document.createElement('button');b.className='el';b.dataset.cat=c;
+  b.innerHTML=`<span class="n">${i+1}</span><span class="s">${s}</span><span class="w">${n}</span>`;
+  b.addEventListener('mouseenter',()=>show(i));b.addEventListener('focus',()=>show(i));b.addEventListener('click',()=>show(i));
+  table.appendChild(b);
+});
+Object.entries(CATS).forEach(([k,v])=>{
+  const b=document.createElement('button');b.textContent=v;b.setAttribute('aria-pressed','false');
+  b.addEventListener('click',()=>{
+    filter=filter===k?null:k;
+    legend.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b&&filter===k)));
+    table.querySelectorAll('.el').forEach(e=>e.classList.toggle('dim',!!filter&&e.dataset.cat!==filter));
+  });
+  legend.appendChild(b);
+});
+show(0);
+document.getElementById('idcard').addEventListener('click',e=>e.currentTarget.classList.toggle('flip'));
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=document.getElementById(b.dataset.copy);
+  const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1600)};
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'};
+  try{navigator.clipboard.writeText(t.textContent).then(done,sel)}catch(e){sel()}
+}));
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>{const r=el.getBoundingClientRect();if(r.top>innerHeight){el.classList.add('pre');io.observe(el)}});
+}
+</script>
+
+</body></html>
