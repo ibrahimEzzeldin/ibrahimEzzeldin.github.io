@@ -14,6 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ibrahimezzeldin.github.io/og-image-v2.png">
 <style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}</style>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#111214">
 <title>Ibrahim Mirghani Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -158,6 +161,29 @@ footer{padding-block:28px;font-family:var(--mono);font-size:11px;color:var(--mut
 }
 @media (max-width:440px){.table{grid-template-columns:repeat(4,minmax(0,1fr))}.card{width:270px;height:410px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* colour: 60 paper / 30 ink / 10 accent, plus one colour per stack category */
+:root{--acc:#ff5b24;--acc-ink:#fff;--c-itsm:#ff5b24;--c-obs:#e8336d;--c-code:#2f6bff;--c-debug:#8a4dff;--c-cloud:#00a389;--c-ai:#f2a900}
+:root[data-theme="dark"]{--acc:#ff7a45;--c-code:#5b8cff;--c-debug:#a57bff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--acc:#ff7a45;--c-code:#5b8cff;--c-debug:#a57bff}}
+::selection{background:var(--acc);color:var(--acc-ink)}
+h1 em,h2 em,.portrait .ini em,.stat .v small{color:var(--acc)}
+.eyebrow{color:var(--acc)}
+.hero .sub{color:var(--ink)}
+nav a:hover,nav a:focus-visible,.copy:hover,.copy:focus-visible{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.strap{background:repeating-linear-gradient(180deg,var(--acc) 0 8px,var(--invert) 8px 10px)}
+.face .photo{background:var(--acc);color:var(--acc-ink)}
+.proj.dark .tag{color:var(--acc);opacity:1}
+.proj:not(.dark){border-top:4px solid var(--acc)}
+.row:first-child .kind{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.row:first-child .when{color:var(--acc);font-weight:500}
+.stat{border-top:3px solid transparent;transition:border-color .2s}.stat:hover{border-top-color:var(--acc)}
+.el{border-top:4px solid var(--cc,var(--line))}
+.el:hover,.el:focus-visible,.el.on{background:var(--cc,var(--invert));color:#fff}
+.el[data-cat="ai"]:hover,.el[data-cat="ai"]:focus-visible,.el[data-cat="ai"].on{color:#111214}
+.detail{border-top:6px solid var(--cc,var(--acc))}
+.detail .s,.detail .cat{color:var(--cc,var(--acc));opacity:1}
+.legend button{border-left:6px solid var(--cc,var(--line))}
+.legend button[aria-pressed="true"]{background:var(--cc);border-color:var(--cc);color:#fff}
 </style>
 
 </head><body>
@@ -413,18 +439,18 @@ const CATS={itsm:"Service management",obs:"Monitoring & alerting",code:"Automati
 const table=document.getElementById('table'),detail=document.getElementById('detail'),legend=document.getElementById('legend');
 let current=0,filter=null;
 function show(i){
-  current=i;const [s,n,c,d]=EL[i];
+  current=i;const [s,n,c,d]=EL[i];detail.style.setProperty('--cc',`var(--c-${c})`);
   detail.innerHTML=`<div class="s">${s}</div><div class="nm">${n}</div><div class="cat">${String(i+1).padStart(2,'0')} · ${CATS[c]}</div><p>${d}</p>`;
   table.querySelectorAll('.el').forEach((b,j)=>b.classList.toggle('on',j===i));
 }
 EL.forEach(([s,n,c],i)=>{
-  const b=document.createElement('button');b.className='el';b.dataset.cat=c;
+  const b=document.createElement('button');b.className='el';b.dataset.cat=c;b.style.setProperty('--cc',`var(--c-${c})`);
   b.innerHTML=`<span class="n">${i+1}</span><span class="s">${s}</span><span class="w">${n}</span>`;
   b.addEventListener('mouseenter',()=>show(i));b.addEventListener('focus',()=>show(i));b.addEventListener('click',()=>show(i));
   table.appendChild(b);
 });
 Object.entries(CATS).forEach(([k,v])=>{
-  const b=document.createElement('button');b.textContent=v;b.setAttribute('aria-pressed','false');
+  const b=document.createElement('button');b.textContent=v;b.setAttribute('aria-pressed','false');b.style.setProperty('--cc',`var(--c-${k})`);
   b.addEventListener('click',()=>{
     filter=filter===k?null:k;
     legend.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b&&filter===k)));
